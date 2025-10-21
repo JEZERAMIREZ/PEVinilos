@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACTO</title>
+    <link rel="shortcut icon" href="./assets/imagenes/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./css/styleproyecto.css">
+</head>
+<body>
+    <header>
+        <h1>ESTA ES LA PAGINA DE CONTACTO</h1><!-- Acá estamos dentro del header -->
+    </header>
+
+    <form action="" method="" target="">
+        <fieldset>
+            <legend>
+                <h1>Información de contacto</h1>
+            </legend>
+        <div>
+            <label for="nombres">Nombre</label>
+            <input type="text" id="nombres" name="nomb" placeholder="Nombre completo" minlength="3" maxlength="30" required>(*)
+        </div>
+
+        <div>
+            <label for="apellidos">Apellidos</label>
+            <input type="text" id="apellidos" name="apell" placeholder="Apellidos" minlength="3" maxlength="30" required>(*)
+        </div>
+
+        <div>
+            <label for="email">Correo Electrónico</label>
+            <!-- expresiones regulares -->
+            <input type="email" id="email" name="mail" placeholder="usuario@example.com" pattern="[a-zA-Z0-9_%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}" size="50px" minlength="10" maxlength="50" required>(*)
+        </div>
+        
+        <div>
+            <label for="telefono">Número</label>
+            <input type="tel" id="telefono" name="tel" placeholder="Número telefónico" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" size="50px" maxlength="50" required>(*)
+            <label>Ej. 123-456-7890</label>
+        </div>
+
+        <div>
+            <label for="direccion">Dirección</label>
+            <input type="text" id="direccion" name="dire" placeholder="calle y número" minlength="5" maxlength="30" required>(*)
+        </div>
+
+        <div>
+            <label for="postal">Código Postal</label>
+            <input type="number" step="any" id="postal" name="postal" minlength="3" maxlength="6">
+        </div>
+        
+        <div>
+            <label for="nacimiento">Fecha de Nacimiento</label>
+            <input type="date" id="nacimiento" placeholder="Fecha de Nacimiento">
+        </div>
+
+        
+        <div>
+            Formación inicial en programación
+            <label for="opcion1">
+                <input type="radio" name="formacion" id="opcion1" value="si" checked>Sí
+            </label>
+            <label for="opcion2">
+                <input type="radio" name="formacion" id="opcion2" value="no">No
+            </label>
+        </div>
+        
+        <div>
+            Selecciona la información que deseas:
+            <br>
+            <input type="checkbox" id="opcion1" name="info[]" value="Rock">
+            <label for="opcion1">Rock</label>
+                        
+            <br>
+            <input type="checkbox" id="opcion2" name="info[]" value="Funk">
+            <label for="opcion2">Funk</label>
+            
+            <br>
+            <input type="checkbox" id="opcion3" name="info[]" value="Jazz">
+            <label for="opcion3">Jazz</label>
+                        
+            <br>
+            <input type="checkbox" id="opcion4" name="info[]" value="Blues">
+            <label for="opcion4">Blues</label>
+            <br>
+        </div>
+
+        <div>
+            <label for="ocupacion">Ocupación</label>
+            <select name="ocupa" id="ocupacion">
+                <option value=""></option> <!-- se pone vacío para que lo tome como primer opción -->
+                <optgroup label="Estudia">
+                    <option value="1">Abogado</option>
+                    <option value="2">Ingeniero</option>
+                    <option value="3">Médico</option>
+                    <option value="4">Arquitecto</option>
+                </optgroup>
+                <optgroup label="Trabaja">
+                    <option value="Abogado">Abogado</option>
+                    <option value="Ingeniero">Ingeniero</option>
+                    <option value="Médico">Médico</option>
+                    <option value="Arquitecto">Arquitecto</option>
+                </optgroup>
+            </select>
+            <select name="ocupa" multiple="true"> <!-- multiple me permite usar Ctrl y seleccionar más de un valor -->
+                <label>Presione Ctrl para seleccion multiple</label>
+                <option value="musico">Músico</option>
+                <option value="pintor">Pintor</option>
+                <option value="actor">Actor</option>
+                <option value="escultor">Escultor</option>
+            </select>
+        </div>
+        
+        <div>
+            <label for="imagen">Selecciona tu imagen de perfil</label>
+            <input type="file" accept="" id="imagen" name="imagen">
+        </div>
+
+        <div>
+            <label for="pass">Contraseña</label>
+            <input type="password" id="pass" name="pass" pattern=".{8,}" required>(*)
+            <label for="pass_confirm">Confirmar Contraseña</label>
+            <input type="password" id="pass_confirm" name="pass_confirm" pattern=".{8,}" required>(*)
+        </div>
+        <legend>Escribe una descripción de tu persona</legend>
+        <textarea name="description" id="description" cols="100" rows="10"></textarea>
+
+        <div>
+            <input type="checkbox" name="terminos" id="terminos" required/>
+            <label for="terminos">Acepto los términos y condiciones</label><br>
+        </div>    
+        <div>
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Limpiar">
+        </div>
+        
+
+
+        </fieldset>
+    </form>
+    <br>
+    <h2><a href="../index.html">Volver</a></h2>
+    <nav>
+        <!-- Acá estamos dentro del nav -->
+    </nav>
+    <main>
+        <!-- Acá estamos dentro del main -->
+    </main>
+    <footer>
+        <!-- Acá estamos dentro del footer -->
+    </footer>
+</body>
+</html>
